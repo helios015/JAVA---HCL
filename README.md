@@ -1,16 +1,5 @@
 # Java practice · HCL assignments
 
-20 standalone Java programs for JDK 21. Each example uses built-in sample data and the Java standard library.
-
-## Run an example
-
-From the repository root, run any source file directly.
-
-```sh
-java JavaBasicsMiniProject.java
-java Day3.java
-java AsyncFutureAndThreads.java
-```
 
 ## Topic guide
 
@@ -25,12 +14,4 @@ java AsyncFutureAndThreads.java
 | Concurrency | [AsyncFutureAndThreads.java](AsyncFutureAndThreads.java) · [Day5.java](Day5.java) |
 | Inventory | [JavaBasicsMiniProject.java](JavaBasicsMiniProject.java) |
 
-## Results to check
 
-- **Inventory** — Selling two USB hubs leaves eight in stock. A rejected webcam sale leaves all four available.
-- **Day 3** — Ten orders total ₹1,88,500 across all statuses. Four delivered orders exceed ₹10,000 each.
-- **Day 5** — The worker threads may print in different orders. The pickup message appears after all three finish.
-
-## Exercise sources
-
-Based on [the original Java practice exercises](https://github.com/prudhvikumarmiriyala/hcl) and [the organized assignment collection](https://github.com/praneeth2109/JAVA-HCL-Assignment-).
